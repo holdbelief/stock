@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-21 08:06 CST",
+  "session_scored": "2026-12-18",
+  "decision": "cash",
+  "recommendations": [],
+  "reason": "No Monday bar yet. Shanghai's last close is still inside the same bounce, 9.72 points above MA20 and 63.74 points under MA60. Not a low turning point.",
+  "shanghai": {
+    "close": 3619.74,
+    "change_pct": 0.10,
+    "open": 3625.95,
+    "high": 3641.24,
+    "low": 3603.73,
+    "prev": 3616.04,
+    "ma20": 3610.025,
+    "ma60": 3683.4837,
+    "rsi": 48.162818,
+    "j": 28.3646,
+    "macd_hist": 7.417167,
+    "macd_hist_prev": 9.325469,
+    "dif": -4.781899,
+    "boll_lower": 3498.9889,
+    "pct_b": 0.543747,
+    "volume_ratio": 0.91,
+    "pe_ttm": 16.46,
+    "breadth": "726/1527/102",
+    "monday_ma20_equal": 3613.765789
+  },
+  "state_capital": {
+    "book": "35 ETFs, all holders",
+    "data_date": "20261218",
+    "updated": "2026-12-21 02:59",
+    "day_yi": 103.62,
+    "five_day_yi": 422.98,
+    "twenty_one_day_yi": 2563.69,
+    "largest_creation": "510300 +112.66",
+    "largest_redemption": "510500 -11.60",
+    "huijin_increase_notice": false
+  },
+  "overnight": {
+    "es": {"last": 7382.110, "prev_settle": 7372.000, "pct": 0.14, "stamp": "2026-12-21 08:06:40"},
+    "nq": {"last": 28176.090, "prev_settle": 28118.250, "pct": 0.21, "stamp": "2026-12-21 08:06:40"},
+    "nikkei_open_print": {"last": 61330.03, "pct": 1.40, "stamp": "2026-12-21 08:06:30"},
+    "a50": {"last": 12803, "pct": 0.21, "stamp": "2026-12-19 05:20 CST", "note": "Friday-night print, not a Monday tick"}
+  },
+  "holding_if_still_held": {
+    "code": "000725",
+    "cost": 4.513,
+    "friday_open": 4.38,
+    "friday_close": 4.32,
+    "friday_low": 4.31,
+    "monday_order": "sell the open if shares remain; do not buy back"
+  }
+}
