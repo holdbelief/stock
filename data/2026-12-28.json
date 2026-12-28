@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-28 08:06 CST",
+  "session_scored": "2026-12-25",
+  "decision": "cash",
+  "recommendations": [],
+  "reason": "No Monday bar yet. Friday's Shanghai close is 67.30 points under MA20, under the lower band, and 22.64 points under 3580.38. Histogram negative and wider. Not a low turning point.",
+  "shanghai": {
+    "close": 3557.74,
+    "change_pct": -0.72,
+    "open": 3577.83,
+    "high": 3600.39,
+    "low": 3555.59,
+    "prev": 3583.72,
+    "ma20": 3625.0375,
+    "ma60": 3655.2938,
+    "rsi": 38.368768,
+    "j": -4.6503,
+    "macd_hist": -9.059523,
+    "macd_hist_prev": -4.613817,
+    "dif": -13.792645,
+    "boll_lower": 3566.0968,
+    "pct_b": -0.0709,
+    "volume_ratio": 0.95,
+    "pe_ttm": 16.23,
+    "breadth_distribution": "704/4631/50",
+    "monday_ma20_equal": 3622.434737
+  },
+  "state_capital": {
+    "book": "35 ETFs, all holders",
+    "data_date": "20261225",
+    "updated": "2026-12-28 03:23",
+    "day_yi": 122.86,
+    "five_day_yi": 656.36,
+    "twenty_one_day_yi": 1900.88,
+    "largest_creation": "510330 +75.88",
+    "largest_redemption": "510500 -4.27",
+    "huijin_increase_notice": false
+  },
+  "overnight": {
+    "es": {
+      "last": 7468.76,
+      "prev_settle": 7494.25,
+      "pct": -0.34,
+      "stamp": "2026-12-28 08:06:43"
+    },
+    "nq": {
+      "last": 28117.44,
+      "prev_settle": 28272.5,
+      "pct": -0.55,
+      "stamp": "2026-12-28 08:06:43"
+    },
+    "nikkei_open_print": {
+      "last": 60256.55,
+      "pct": 0.02,
+      "stamp": "2026-12-28 09:06 JST",
+      "note": "Official opening-session print, not a close"
+    },
+    "a50": {
+      "last": 12578.7,
+      "pct": -0.05,
+      "stamp": "2026-12-26 05:14:50",
+      "note": "Saturday print, not a Monday tick"
+    },
+    "chip_bill": "AP 2026-12-27: Trump will not sign the Export Controls Modernization Act and will allow it to become law"
+  },
+  "holding_if_still_held": {
+    "code": "000725",
+    "cost": 4.513,
+    "friday_open": 4.23,
+    "friday_close": 4.12,
+    "friday_low": 4.11,
+    "monday_order": "sell the open if shares remain; do not buy back"
+  }
+}
